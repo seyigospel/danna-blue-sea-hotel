@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071d35">
+<title>Hotel Gallery | Danna Blue Sea Hotel</title>
+<style>
+:root{--navy:#071d35;--blue:#07509a;--gold:#d9b35f;--cream:#fbf8f1;--ink:#172638;--muted:#687789}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{text-decoration:none;color:inherit}
+.top{background:var(--navy);color:#fff;text-align:center;padding:9px 14px;font-size:13px}
+.top a{color:#f4d99d}
+.nav{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 4px 20px #071d3512}
+.navin{max-width:1200px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font:700 18px Georgia,serif}
+.brand img{width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+.brand small{display:block;font:10px Arial;letter-spacing:2px;color:#a47a38;margin-top:4px}
+.links{display:flex;gap:20px;font-size:14px;font-weight:bold}
+.links a:hover{color:#a47a38}
+.btn{display:inline-block;background:var(--gold);color:#172638;padding:13px 22px;border-radius:3px;font-weight:800}
+.btn.dark{background:var(--navy);color:#fff}
+.hero{min-height:610px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(3,18,34,.88),rgba(3,18,34,.24)),url('images/hotel-exterior.jpg') center/cover}
+.heroin{max-width:1200px;width:100%;margin:auto;padding:90px 24px}
+.eyebrow,.tag{color:#d9b35f;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+.hero h1{font:clamp(42px,7vw,76px)/1.05 Georgia,serif;max-width:730px;margin:18px 0}
+.hero p{max-width:600px;font-size:18px;color:#f1f3f5}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.outline{border:1px solid #fff;color:#fff;padding:12px 22px;border-radius:3px;font-weight:bold}
+.wrap{max-width:1200px;margin:auto;padding:76px 24px}
+.center{text-align:center}
+.title{font:clamp(30px,4vw,44px)/1.15 Georgia,serif;color:var(--navy);margin:10px 0 15px}
+.intro{max-width:720px;margin:0 auto;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover;border-radius:4px}
+.about p{color:var(--muted)}
+.cream{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.card{background:#fff;box-shadow:0 12px 35px #0a284014;border-radius:5px;overflow:hidden;text-align:left}
+.card img{width:100%;height:230px;object-fit:cover;display:block}
+.cardbody{padding:22px}
+.card h3{font:24px Georgia,serif;color:var(--navy);margin:0 0 8px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.feature{padding:26px;background:#fff;border:1px solid #eee5d5;text-align:left}
+.feature .num{font:30px Georgia;color:#c49b56}
+.feature h3{color:var(--navy);margin:8px 0}
+.feature p{color:var(--muted);font-size:14px;margin:0}
+.party{background:linear-gradient(90deg,#061a30ee,#061a3080),url('images/party-entertainment.jpg') center/cover;color:white}
+.party .title{color:#fff}
+.party p{max-width:700px;color:#e4e9ef}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:210px 210px;gap:12px;margin-top:34px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.gallery img:first-child{grid-row:span 2}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
+.contactbox{padding:30px;background:#fff}
+.contactbox p{color:var(--muted)}
+.map{width:100%;height:320px;border:0}
+.footer{background:var(--navy);color:#e9eef3;padding:42px 24px}
+.footerin{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+.footer small{color:#b8c4d0}
+.wa{position:fixed;right:20px;bottom:20px;z-index:20;background:#1fa855;color:#fff;padding:14px 18px;border-radius:50px;font-weight:bold;box-shadow:0 8px 25px #0003}
+
+/* Booking enquiry form */
+.booking-form{max-width:760px;margin:35px auto 0;background:#fff;padding:28px;border:1px solid #eee5d5;box-shadow:0 10px 30px #071d3510;display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.booking-form label{font-weight:bold;color:#071d35;font-size:14px}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;padding:13px;margin-top:7px;border:1px solid #d9dfe5;border-radius:3px;font:15px Arial}
+.booking-form textarea{min-height:100px;resize:vertical}
+.booking-form .full{grid-column:1/-1}
+.booking-form button{border:0;cursor:pointer;font-size:16px;width:100%}
+.booking-note{font-size:13px;color:var(--muted);margin-top:14px}
+
+@media(max-width:800px){
+.links{display:none}
+.navin{padding:10px 15px}
+.hero{min-height:560px}
+.heroin{padding:75px 22px}
+.about,.contact{grid-template-columns:1fr}
+.cards,.features{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px}
+.gallery img:first-child{grid-row:auto;grid-column:span 2}
+.wrap{padding:58px 20px}
+}
+@media(max-width:520px){
+.cards,.features{grid-template-columns:1fr}
+.hero h1{font-size:44px}
+.about img{height:290px}
+.gallery{grid-template-rows:145px 120px;gap:8px}
+.wa{right:12px;bottom:12px}
+.brand{font-size:15px}
+.brand img{width:48px;height:48px}
+.booking-form{grid-template-columns:1fr;padding:18px}
+.booking-form .full{grid-column:auto}
+}
+
+
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.navin{flex-wrap:wrap}
+@media(max-width:800px){.links{display:flex;order:3;width:100%;font-size:12px;gap:8px 13px}.navin{justify-content:center}.brand{margin-right:auto}.navin>.btn{margin-left:auto}}
+@media(max-width:520px){.links{font-size:11px;gap:6px 10px}.navin>.btn{padding:9px 12px;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="top">
+A PLACE TO STAY, DINE & ENJOY LAGOS &nbsp; | &nbsp;
+<a href="https://wa.me/2349018270886">Reservations: +234 901 827 0886</a>
+</div>
+<header class="nav"><div class="navin">
+<a class="brand" href="index.html"><img src="images/hotel-logo.jpg" alt="Danna Blue Sea Hotel logo"><span>DANNA BLUE SEA HOTEL<small>LAGOS · NIGERIA</small></span></a>
+<nav class="links">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="accommodation.html">Accommodation</a><a href="restaurant.html">Restaurant</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="booking.html">Book a Stay</a><a href="contact.html">Contact</a>
+</nav><a class="btn" href="booking.html">Book a Stay</a></div></header>
+<main><section id="gallery" class="wrap center">
+<div class="tag">Real views of the hotel</div>
+<h2 class="title">Explore Danna Blue Sea</h2>
+<p class="intro">A look at the spaces and atmosphere at Danna Blue Sea Hotel.</p>
+<div class="gallery">
+<img src="images/hotel-exterior.jpg" alt="Danna Blue Sea Hotel exterior">
+<img src="images/guest-lounge.jpg" alt="Outdoor guest lounge">
+<img src="images/restaurant-terrace.jpg" alt="Restaurant terrace">
+<img src="images/hotel-staircase.jpg" alt="Hotel staircase">
+<img src="images/party-entertainment.jpg" alt="Entertainment sound setup">
+<img src="images/hotel-entrance.jpg" alt="Hotel entrance">
+<img src="images/terrace-roof.jpg" alt="Covered terrace roof">
+</div>
+</section></main>
+<footer class="footer">
+<div class="footerin">
+<div><strong style="font:24px Georgia">DANNA BLUE SEA HOTEL</strong><br><small>Stay · Dine · Enjoy</small></div>
+<div><small>Okun Mopo, Akinlade Road, along Coastal Road, Lagos State, Nigeria<br>WhatsApp: +234 901 827 0886</small></div>
+<div><small>© 2026 Danna Blue Sea Hotel. All rights reserved.</small></div>
+</div>
+</footer>
+<a class="wa" href="https://wa.me/2349018270886?text=Hello%20Danna%20Blue%20Sea%20Hotel%2C%20I%20would%20like%20to%20make%20an%20enquiry." aria-label="Chat with Danna Blue Sea Hotel on WhatsApp">WhatsApp Us</a>
+</body>
+</html>
